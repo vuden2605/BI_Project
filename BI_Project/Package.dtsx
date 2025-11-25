@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/25/2025 8:47:56 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="VUDEN"
+  DTS:CreatorName="VUDEN\ACER"
+  DTS:DTSID="{81FA8131-F8B2-4018-A7EE-80E0145DFC01}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5467.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{5BFA9E6B-FAAB-4974-9952-9A8F4E7E5C17}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>

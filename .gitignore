@@ -1,0 +1,35 @@
+# Visual Studio cache/options
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# SSIS Build results
+bin/
+obj/
+*.ispac
+*.dtproj.user
+
+# SSIS Deployment
+*.SSISDeploymentManifest
+*.isdeploymentwizard
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+~$*
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Azure connection configs (nếu có sensitive data)
+# Uncomment dòng dưới nếu cần:
+# *.conmgr
